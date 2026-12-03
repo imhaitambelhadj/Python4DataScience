@@ -11,7 +11,7 @@ def all_thing_is_obj(object: Any) -> int:
     elif object_type is dict:
         print("Dict :", object_type)
     elif object_type is str:
-        print(object,"is in the kitchen", object_type)
+        print(object,"is in the kitchen :", object_type)
     else:
         print("Type not found")
     return 42
